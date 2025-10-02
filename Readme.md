@@ -1,6 +1,23 @@
-# Flink Quickstart Java Project
+# Flink CEP Pattern Detection 
 
-This is a basic Apache Flink Java project created using the Flink Maven archetype. It provides a starting point for developing Flink streaming applications.
+This project demonstrates pattern detection in data streams using Apache Flink's Complex Event Processing (CEP) capabilities.
+
+The application processes a stream of events (clicks, scrolls, purchases) and detects specific patterns in real-time using Flink CEP. The pattern matching logic looks for sequences of events with specific IDs and types.
+
+Key features:
+- Pattern detection using Flink CEP
+- Event stream processing
+- Kafka integration for input/output
+- Unit tests for pattern matching logic
+- Integration tests for full pipeline
+
+The pattern detection is configured to identify sequences of:
+1. A "start" event with ID=1
+2. Followed by a "middle" event with ID=2  
+3. Followed by an "end" event with ID=3
+
+When a matching pattern is found, it outputs a message with the detected event sequence.
+
 
 ## Project Details
 - GroupId: io.github._0x1d1983
