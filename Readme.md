@@ -25,3 +25,23 @@ mvn archetype:generate                \
   -DarchetypeArtifactId=flink-quickstart-java \
   -DarchetypeVersion=2.1.0
 ```
+
+```
+/usr/libexec/java_home -V
+export JAVA_HOME=`/usr/libexec/java_home -v 11.0.16.1`
+```
+
+```
+   export JAVA_HOME=$(/usr/libexec/java_home -v 11)
+   mvn test
+```
+
+```
+   mvn test -Dtest=PatternMatchingLogicTest  # Fast logic tests
+   mvn test -Dtest=DataStreamJobTest         # Component tests
+   mvn test -Dtest=DataStreamJobIntegrationTest  # Pipeline tests
+```
+
+```
+   mvn clean package  # Creates fat JAR
+```
